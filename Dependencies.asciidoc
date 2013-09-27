@@ -1,5 +1,1 @@
-Test
-
-INFO: info
-
-TIP: tip
+TIP: This is a tip
