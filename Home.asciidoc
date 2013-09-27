@@ -1,6 +1,3 @@
 Welcome to the forklift wiki!
 
- Test
- TEST
-
-TIP: Tip
+link:Dependencies.asciidoc[Dependencies]
