@@ -2,3 +2,5 @@ Welcome to the forklift wiki!
 
  Test
  TEST
+
+TIP: Tip
