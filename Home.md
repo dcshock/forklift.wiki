@@ -6,5 +6,5 @@
 2. Master [![Build Status](https://travis-ci.org/dcshock/forklift.png?branch=master)](https://travis-ci.org/dcshock/forklift)
 
 ### Pages
-[Dependencies](wiki/Dependencies)
+[Build](wiki/Build)
 
