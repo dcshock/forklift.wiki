@@ -1,3 +1,6 @@
 Welcome to the forklift wiki!
 
+Develop Branch Status
+image:https://travis-ci.org/dcshock/forklift.png?branch=develop["Build Status", link="https://travis-ci.org/dcshock/forklift"]
+
 link:wiki/Dependencies[Dependencies]
