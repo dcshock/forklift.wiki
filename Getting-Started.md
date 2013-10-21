@@ -1,9 +1,8 @@
-= Getting Started with ForkLift
+# Getting Started with ForkLift
 
-==== Startup
+### Startup
 
-[source java]
-----
+```java
 ForkLift forklift = new ForkLift();
 forklift.start();
-----
+```
