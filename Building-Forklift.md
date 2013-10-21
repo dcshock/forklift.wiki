@@ -1,5 +1,3 @@
-## Building ForkLift
-
 Here is a quick intro on how to get started building ForkLift.
 
 ## Requirements
