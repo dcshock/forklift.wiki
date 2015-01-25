@@ -3,5 +3,6 @@ Forklift has a built in auditing process that can send notification events to wa
 * Validating - Execution of the validation phase of message processing has started.
 * Invalid - Validation determined the message was not properly formatted.
 * Processing - Message is currently processing against the message handler.
+* Retrying - Same as Processing, but also indicates this is not he first time the messages has attempted to process. 
 * Error - Processing of the message failed.
 * Complete - Processing of the message completed successfully.
